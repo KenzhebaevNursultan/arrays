@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Домашние задания — Массивы</title>
+    <style>
+      :root {
+        --bg: #f6efe6;
+        --surface: rgba(255, 251, 245, 0.96);
+        --surface-strong: #fffdf9;
+        --text: #1f1a17;
+        --muted: #625850;
+        --accent: #b55e3c;
+        --accent-dark: #7d3b24;
+        --line: rgba(70, 47, 32, 0.12);
+        --shadow: 0 18px 42px rgba(69, 45, 27, 0.12);
+        --radius: 22px;
+        --mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+        --sans: "Trebuchet MS", "Segoe UI", sans-serif;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: var(--sans);
+        background: var(--bg);
+        color: var(--text);
+        min-height: 100vh;
+        padding: 52px 20px 80px;
+      }
+
+      .page-title {
+        text-align: center;
+        margin-bottom: 52px;
+      }
+
+      .page-title h1 {
+        font-size: 2rem;
+        color: var(--accent-dark);
+        letter-spacing: -0.5px;
+        margin-bottom: 6px;
+      }
+
+      .page-title p {
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+
+      .tasks {
+        max-width: 780px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 28px;
+      }
+
+      .task {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+        overflow: hidden;
+      }
+
+      .task-header {
+        display: flex;
+        align-items: flex-start;
+        gap: 16px;
+        padding: 24px 28px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .task-number {
+        background: var(--accent);
+        color: #fff;
+        width: 40px;
+        height: 40px;
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 700;
+        font-size: 1rem;
+        flex-shrink: 0;
+      }
+
+      .task-meta {
+        flex: 1;
+      }
+
+      .task-meta h2 {
+        font-size: 1.05rem;
+        color: var(--text);
+        margin-bottom: 6px;
+        line-height: 1.4;
+      }
+
+      .task-meta p {
+        color: var(--muted);
+        font-size: 0.88rem;
+        line-height: 1.6;
+      }
+
+      .task-meta p code {
+        font-family: var(--mono);
+        font-size: 0.82rem;
+        background: rgba(181, 94, 60, 0.1);
+        color: var(--accent-dark);
+        padding: 1px 6px;
+        border-radius: 5px;
+      }
+
+      .difficulty {
+        font-size: 0.72rem;
+        font-weight: 700;
+        padding: 4px 11px;
+        border-radius: 20px;
+        flex-shrink: 0;
+        letter-spacing: 0.3px;
+        text-transform: uppercase;
+      }
+      .easy {
+        background: #e8f5e9;
+        color: #2e7d32;
+      }
+      .medium {
+        background: #fff3e0;
+        color: #e65100;
+      }
+      .hard {
+        background: #fce4ec;
+        color: #ad1457;
+      }
+
+      .tags {
+        margin-top: 8px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+      }
+
+      .tag {
+        font-size: 0.72rem;
+        padding: 2px 9px;
+        border-radius: 20px;
+        background: rgba(181, 94, 60, 0.08);
+        color: var(--accent);
+        border: 1px solid rgba(181, 94, 60, 0.18);
+        font-family: var(--mono);
+      }
+
+      .code-area-wrap {
+        padding: 20px 28px 24px;
+      }
+
+      .code-area {
+        width: 100%;
+        min-height: 130px;
+        background: var(--surface-strong);
+        border: 1.5px solid var(--line);
+        border-radius: 14px;
+        color: var(--text);
+        font-family: var(--mono);
+        font-size: 0.88rem;
+        padding: 14px 16px;
+        resize: vertical;
+        line-height: 1.65;
+        tab-size: 2;
+        outline: none;
+        transition: border-color 0.2s;
+      }
+
+      .code-area:focus {
+        border-color: var(--accent);
+      }
+
+      @media (max-width: 600px) {
+        .task-header,
+        .code-area-wrap {
+          padding: 18px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page-title">
+      <h1>Домашние задания</h1>
+      <p>Тема: Массивы (Arrays) &nbsp;·&nbsp; 10 заданий</p>
+    </div>
+
+    <div class="tasks">
+      <!-- 1 -->
+      <div class="task">
+        <div class="task-header">
+          <div class="task-number">1</div>
+          <div class="task-meta">
+            <h2>Создай массив и найди его длину</h2>
+            <p>
+              Создай массив из 5 любых городов Кыргызстана. Выведи сам массив и
+              его длину через <code>console.log</code>.
+            </p>
+            <div class="tags">
+              <span class="tag">array</span><span class="tag">.length</span>
+            </div>
+          </div>
+          <span class="difficulty easy">Легко</span>
+        </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="task">
+        <div class="task-header">
+          <div class="task-number">2</div>
+          <div class="task-meta">
+            <h2>Метод .at() — последний и предпоследний</h2>
+            <p>
+              Дан массив <code>["a","b","c","d","e"]</code>. Используя
+              <code>.at()</code> с отрицательными числами, выведи последний и
+              предпоследний элемент.
+            </p>
+            <div class="tags">
+              <span class="tag">.at()</span
+              ><span class="tag">отрицательный индекс</span>
+            </div>
+          </div>
+          <span class="difficulty easy">Легко</span>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="task">
+        <div class="task-header">
+          <div class="task-number">3</div>
+          <div class="task-meta">
+            <h2>push и pop</h2>
+            <p>
+              Начни с <code>["html", "css"]</code>. Добавь
+              <code>"javascript"</code> и <code>"react"</code> в конец через
+              <code>push</code>. Затем удали последний через <code>pop</code>.
+              Выведи результат.
+            </p>
+            <div class="tags">
+              <span class="tag">push</span><span class="tag">pop</span>
+            </div>
+          </div>
+          <span class="difficulty easy">Легко</span>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="task">
+        <div class="task-header">
+          <div class="task-number">4</div>
+          <div class="task-meta">
+            <h2>shift и unshift — работа с началом</h2>
+            <p>
+              Массив <code>["вторник", "среда", "четверг"]</code>. Удали первый
+              элемент через <code>shift</code>. Добавь
+              <code>"понедельник"</code> в начало через <code>unshift</code>.
+              Выведи итог.
+            </p>
+            <div class="tags">
+              <span class="tag">shift</span><span class="tag">unshift</span>
+            </div>
+          </div>
+          <span class="difficulty easy">Легко</span>
+        </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="task">
+        <div class="task-header">
+          <div class="task-number">5</div>
+          <div class="task-meta">
+            <h2>Копирование через spread оператор</h2>
+            <p>
+              Создай массив <code>["Алмаз", "Айгуль"]</code>. Скопируй через
+              <code>...</code>. Измени первый элемент копии. Выведи оба массива
+              — убедись, что оригинал не изменился.
+            </p>
+            <div class="tags">
+              <span class="tag">spread ...</span
+              ><span class="tag">копирование</span>
+            </div>
+          </div>
+          <span class="difficulty easy">Легко</span>
+        </div>
+      </div>
+
+      <!-- 6 -->
+      <div class="task">
+        <div class="task-header">
+          <div class="task-number">6</div>
+          <div class="task-meta">
+            <h2>Сумма всех чисел массива</h2>
+            <p>
+              Дан массив <code>[5, 15, 25, 35, 45, 55]</code>. Используя цикл
+              <code>for</code>, найди и выведи сумму всех чисел.
+            </p>
+            <div class="tags">
+              <span class="tag">for loop</span><span class="tag">сумма</span>
+            </div>
+          </div>
+          <span class="difficulty easy">Легко</span>
+        </div>
+      </div>
+
+      <!-- 7 -->
+      <div class="task">
+        <div class="task-header">
+          <div class="task-number">7</div>
+          <div class="task-meta">
+            <h2>Сложи только настоящие числа</h2>
+            <p>
+              Массив <code>[10, "привет", 20, true, 30, "100", 40]</code>. Сложи
+              только элементы с типом <code>number</code>. Строки и boolean не
+              считаются.
+            </p>
+            <div class="tags">
+              <span class="tag">typeof</span><span class="tag">if</span
+              ><span class="tag">for loop</span>
+            </div>
+          </div>
+          <span class="difficulty medium">Средне</span>
+        </div>
+      </div>
+
+      <!-- 8 -->
+      <div class="task">
+        <div class="task-header">
+          <div class="task-number">8</div>
+          <div class="task-meta">
+            <h2>Посчитай количество каждого цвета</h2>
+            <p>
+              Массив
+              <code
+                >["красный","синий","красный","зелёный","синий","красный"]</code
+              >. Подсчитай и выведи сколько раз встречается каждый цвет.
+            </p>
+            <div class="tags">
+              <span class="tag">счётчики</span><span class="tag">for loop</span
+              ><span class="tag">if</span>
+            </div>
+          </div>
+          <span class="difficulty medium">Средне</span>
+        </div>
+      </div>
+
+      <!-- 9 -->
+      <div class="task">
+        <div class="task-header">
+          <div class="task-number">9</div>
+          <div class="task-meta">
+            <h2>Найди максимальное число</h2>
+            <p>
+              Массив <code>[34, 7, 89, 12, 56, 3, 100, 45]</code>. Используя
+              цикл <code>for</code>, найди самое большое число — без
+              <code>Math.max</code>.
+            </p>
+            <div class="tags">
+              <span class="tag">for loop</span><span class="tag">if</span
+              ><span class="tag">логика</span>
+            </div>
+          </div>
+          <span class="difficulty medium">Средне</span>
+        </div>
+      </div>
+
+      <div class="task">
+        <div class="task-header">
+          <div class="task-number">10</div>
+          <div class="task-meta">
+            <h2>Игра в карты — switch + массив</h2>
+            <p>
+              Массив карт: <code>[1, 5, 3, 1, 2, 4, 5, 3]</code>. Правила:
+              <code>1</code>=+100, <code>2</code>=+50, <code>3</code>=+25,
+              <code>4</code>=−10, <code>5</code>=−50. Используй
+              <code>switch</code> и выведи итоговый счёт.
+            </p>
+            <div class="tags">
+              <span class="tag">switch</span><span class="tag">for loop</span
+              ><span class="tag">счёт</span>
+            </div>
+          </div>
+          <span class="difficulty hard">Сложно</span>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
